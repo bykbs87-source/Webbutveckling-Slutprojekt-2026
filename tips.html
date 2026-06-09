@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projekt och byggquiz fran Astra Byggverk.">
+  <title>Projekt | Astra Byggverk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Astra Byggverk startsida">
+      <span class="logo-mark">AB</span>
+      <span>Astra Byggverk</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      Meny
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Huvudmeny">
+      <a href="index.html">Start</a>
+      <a href="tips.html">Projekt</a>
+      <a href="kontakt.html">Offert</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="reveal">
+        <p class="eyebrow">Projektportfölj</p>
+        <h1>Detaljer som känns byggda för natten.</h1>
+        <p>Utforska tre fiktiva projekt och filtrera mellan villor, kontor och renoveringar.</p>
+      </div>
+      <div class="intro-render reveal" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="filter-bar reveal" aria-label="Projektfilter">
+        <button class="filter-button active" type="button" data-filter="all">Alla</button>
+        <button class="filter-button" type="button" data-filter="villa">Villor</button>
+        <button class="filter-button" type="button" data-filter="kontor">Kontor</button>
+        <button class="filter-button" type="button" data-filter="renovering">Renovering</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="villa">
+          <div class="project-image villa"></div>
+          <span>Villa</span>
+          <h2>Nordljus Residence</h2>
+          <p>En mörk stenfasad, stora glaspartier och integrerad innergård.</p>
+        </article>
+        <article class="project-card reveal" data-category="kontor">
+          <div class="project-image office"></div>
+          <span>Kontor</span>
+          <h2>Obsidian Office</h2>
+          <p>Tre plan arbetsmiljö med akustikzoner, lounge och smart belysning.</p>
+        </article>
+        <article class="project-card reveal" data-category="renovering">
+          <div class="project-image renovation"></div>
+          <span>Renovering</span>
+          <h2>Forge Loft</h2>
+          <p>Gammal industrilokal ombyggd till exklusiv bostad med synliga balkar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz-section reveal" aria-labelledby="quiz-title">
+      <div class="quiz-copy">
+        <p class="eyebrow">Interaktivt</p>
+        <h2 id="quiz-title">Byggquiz</h2>
+        <p>Testa tre snabba frågor om byggprocessen. Resultatet räknas ut direkt på sidan.</p>
+      </div>
+
+      <form id="quiz-form" class="quiz-form">
+        <fieldset>
+          <legend>1. Vad gör en projektledare?</legend>
+          <label><input type="radio" name="q1" value="correct"> Samordnar tidplan, budget och team</label>
+          <label><input type="radio" name="q1" value="wrong"> Väljer endast färg pa väggar</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Varför behovs slutbesiktning?</legend>
+          <label><input type="radio" name="q2" value="correct"> För att kontrollera kvalitet och fel innan överlamning</label>
+          <label><input type="radio" name="q2" value="wrong"> För att starta projektet snabbare</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Vad är en realistisk kalkyl?</legend>
+          <label><input type="radio" name="q3" value="wrong"> En gissning utan materiallista</label>
+          <label><input type="radio" name="q3" value="correct"> En budget med arbete, material och riskmarginal</label>
+        </fieldset>
+
+        <button class="button primary" type="submit">Räkna resultat</button>
+        <p id="quiz-result" class="result-text" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Astra Byggverk. Fiktivt företag för skolprojekt i webbutveckling.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

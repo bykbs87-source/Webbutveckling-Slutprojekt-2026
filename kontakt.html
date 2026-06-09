@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Begär offert från Astra Byggverk.">
+  <title>Offert | Astra Byggverk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="Astra Byggverk startsida">
+      <span class="logo-mark">AB</span>
+      <span>Astra Byggverk</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+      Meny
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Huvudmeny">
+      <a href="index.html">Start</a>
+      <a href="tips.html">Projekt</a>
+      <a href="kontakt.html">Offert</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro contact-intro">
+      <div class="reveal">
+        <p class="eyebrow">Offert</p>
+        <h1>Berätta vad du vill bygga.</h1>
+        <p>Formuläret kontrollerar dina uppgifter med JavaScript och ger direkt respons på sidan.</p>
+      </div>
+    </section>
+
+    <section class="contact-layout">
+      <form id="contact-form" class="contact-form reveal" novalidate>
+        <div class="form-row">
+          <label for="name">Namn</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">E-post</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="form-row">
+          <label for="topic">Typ av projekt</label>
+          <select id="topic" name="topic" required>
+            <option value="">Välj projekt</option>
+            <option>Ny villa</option>
+            <option>Kontor eller lokal</option>
+            <option>Renovering</option>
+            <option>Projektledning</option>
+          </select>
+        </div>
+
+        <div class="form-row">
+          <label for="budget">Ungefär budget</label>
+          <input id="budget" name="budget" type="range" min="500000" max="8000000" step="250000" value="2500000">
+          <small id="budget-output">2 500 000 kr</small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Beskriv projektet</label>
+          <textarea id="message" name="message" rows="6" maxlength="300" required></textarea>
+          <small id="char-count">0 / 300 tecken</small>
+        </div>
+
+        <button class="button primary" type="submit">Skicka offertförfrågan</button>
+        <p id="form-message" class="result-text" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-info reveal">
+        <h2>Kontaktuppgifter</h2>
+        <p><strong>E-post:</strong> offert@astrabyggverk.se</p>
+        <p><strong>Telefon:</strong> 08-420 26 900</p>
+        <p><strong>Oppet:</strong> Måndag-fredag 08.00-17.00</p>
+        <div class="mini-map" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Astra Byggverk. Fiktivt företag for skolprojekt i webbutveckling.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
